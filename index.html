@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог товаров</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Каталог товаров</h1>
+
+    <div class="controls">
+        <input type="text" id="search" placeholder="Поиск товара">
+
+        <select id="category">
+            <option value="Все">Все категории</option>
+            <option value="Электроника">Электроника</option>
+            <option value="Одежда">Одежда</option>
+            <option value="Дом">Дом</option>
+        </select>
+
+        <select id="sort">
+            <option value="default">Без сортировки</option>
+            <option value="asc">Сначала дешевле</option>
+            <option value="desc">Сначала дороже</option>
+        </select>
+    </div>
+
+    <div id="catalog"></div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
